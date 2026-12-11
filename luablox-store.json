@@ -1,19 +1,5 @@
 {
- "borders": [
-  {
-   "color": "#9b45ff",
-   "currency": "coins",
-   "desc": "Avatar border",
-   "id": "custom_1797004272355",
-   "image": "https://i.pinimg.com/originals/e8/84/9a/e8849ab3b1cabaefbb69394dd065ee09.gif",
-   "layer": "front",
-   "name": "Green Flame",
-   "price": 50,
-   "robuxProductId": "",
-   "style": "glow",
-   "type": "Avatar border"
-  }
- ],
+ "borders": [],
  "frames": [
   {
    "color": "#37ff00",
@@ -104,5 +90,5 @@
    "value": "lb_admin_custom_1797004812767"
   }
  ],
- "publishedAt": "2026-12-11T17:19:54.130Z"
+ "publishedAt": "2026-12-11T18:12:27.952Z"
 }
