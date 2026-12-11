@@ -27,6 +27,19 @@
    "robuxProductId": "2117402409",
    "style": "solid",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Profile frame",
+   "id": "custom_1797004812767",
+   "image": "https://i.pinimg.com/originals/fd/23/02/fd2302671608a6c21dcecf8a8d9fd039.gif",
+   "layer": "behind",
+   "name": "La Goku",
+   "price": 67,
+   "robuxProductId": "2118368161",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [],
@@ -53,7 +66,16 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1797003502216"
+  },
+  {
+   "kind": "frame",
+   "label": "La Goku",
+   "link": "https://i.pinimg.com/originals/fd/23/02/fd2302671608a6c21dcecf8a8d9fd039.gif",
+   "passId": "2118368161",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1797004812767"
   }
  ],
- "publishedAt": "2026-12-11T16:00:07.844Z"
+ "publishedAt": "2026-12-11T16:00:15.285Z"
 }
