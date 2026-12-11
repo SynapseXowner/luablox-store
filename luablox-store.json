@@ -1,12 +1,36 @@
 {
  "borders": [],
- "frames": [],
+ "frames": [
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Profile frame",
+   "id": "custom_1797001857832",
+   "image": "https://i.pinimg.com/originals/fa/16/51/fa16514fbec646d08f51e1bd5fdc6ab5.gif",
+   "layer": "behind",
+   "name": "Rick & Morty",
+   "price": 15,
+   "robuxProductId": "2117402409",
+   "style": "glow",
+   "type": "Profile frame"
+  }
+ ],
  "names": [],
  "icons": [],
  "donorTiers": {
   "silver": 200,
   "gold": 500
  },
- "gamepasses": [],
- "publishedAt": "2026-12-11T15:10:51.525Z"
+ "gamepasses": [
+  {
+   "kind": "frame",
+   "label": "Rick & Morty",
+   "link": "https://i.pinimg.com/originals/fa/16/51/fa16514fbec646d08f51e1bd5fdc6ab5.gif",
+   "passId": "2117402409",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1797001857832"
+  }
+ ],
+ "publishedAt": "2026-12-11T15:11:00.343Z"
 }
