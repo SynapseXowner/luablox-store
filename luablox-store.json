@@ -14,7 +14,21 @@
    "type": "Avatar border"
   }
  ],
- "frames": [],
+ "frames": [
+  {
+   "color": "#37ff00",
+   "currency": "robux",
+   "desc": "Profile frame",
+   "id": "custom_1797003502216",
+   "image": "https://cdn.inevent.com/918/76271/96852c0812e4bb3076b81f034a1edad954b5b20a.gif",
+   "layer": "behind",
+   "name": "Rick & Morty",
+   "price": 15,
+   "robuxProductId": "2117402409",
+   "style": "solid",
+   "type": "Profile frame"
+  }
+ ],
  "names": [],
  "icons": [],
  "donorTiers": {
@@ -41,5 +55,5 @@
    "value": "lb_admin_custom_1797003502216"
   }
  ],
- "publishedAt": "2026-12-11T15:56:11.170Z"
+ "publishedAt": "2026-12-11T16:00:07.844Z"
 }
