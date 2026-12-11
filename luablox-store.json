@@ -1,5 +1,19 @@
 {
- "borders": [],
+ "borders": [
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Avatar border",
+   "id": "custom_1797012849594",
+   "image": "https://i.pinimg.com/originals/9c/da/48/9cda48207a35340b700ee44d2b5efada.gif",
+   "layer": "behind",
+   "name": "Blue FLaming",
+   "price": 25,
+   "robuxProductId": "",
+   "style": "gradient",
+   "type": "Avatar border"
+  }
+ ],
  "frames": [
   {
    "color": "#37ff00",
@@ -90,5 +104,5 @@
    "value": "lb_admin_custom_1797004812767"
   }
  ],
- "publishedAt": "2026-12-11T18:14:05.210Z"
+ "publishedAt": "2026-12-11T18:14:12.104Z"
 }
