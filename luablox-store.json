@@ -42,7 +42,25 @@
    "type": "Profile frame"
   }
  ],
- "names": [],
+ "names": [
+  {
+   "animated": true,
+   "colors": [
+    "#9b45ff",
+    "#ff6bd6",
+    "#70e8ff"
+   ],
+   "currency": "coins",
+   "fill": "gif",
+   "font": "press-start-2p",
+   "glow": true,
+   "id": "name_1797004920559",
+   "image": "https://i.pinimg.com/originals/50/5c/cb/505ccb92d127120259714cc981b141bc.gif",
+   "name": "Black Electric",
+   "price": 25,
+   "robuxProductId": ""
+  }
+ ],
  "icons": [],
  "donorTiers": {
   "silver": 200,
@@ -77,5 +95,5 @@
    "value": "lb_admin_custom_1797004812767"
   }
  ],
- "publishedAt": "2026-12-11T16:00:15.285Z"
+ "publishedAt": "2026-12-11T16:02:03.073Z"
 }
