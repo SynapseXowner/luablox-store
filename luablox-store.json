@@ -105,6 +105,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Profile frame",
+   "id": "custom_1797966877557",
+   "image": "https://miro.medium.com/v2/resize:fit:1400/1*ZpaDo3ahW9clK7ZH9Tgtqg.gif",
+   "layer": "behind",
+   "name": "Storm City Night",
+   "price": 31,
+   "robuxProductId": "2132167013",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -202,7 +215,16 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1797958022237"
+  },
+  {
+   "kind": "frame",
+   "label": "Storm City Night",
+   "link": "https://miro.medium.com/v2/resize:fit:1400/1*ZpaDo3ahW9clK7ZH9Tgtqg.gif",
+   "passId": "2132167013",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1797966877557"
   }
  ],
- "publishedAt": "2026-12-22T16:52:24.390Z"
+ "publishedAt": "2026-12-22T19:14:40.069Z"
 }
