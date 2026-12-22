@@ -202,6 +202,14 @@
    "name": "Dowg",
    "price": 55,
    "robuxProductId": ""
+  },
+  {
+   "currency": "robux",
+   "id": "icon_1797976787870",
+   "image": "https://media.printables.com/media/prints/155802/images/1459509_3dd3fa05-31d0-4c7f-93cd-810ffb045366/demon-eyes.gif",
+   "name": "Eyes Name",
+   "price": 55,
+   "robuxProductId": "2129578955"
   }
  ],
  "donorTiers": {
@@ -289,6 +297,15 @@
    "passName": "",
    "passPrice": "",
    "value": "name_1797976443088"
+  },
+  {
+   "kind": "icon",
+   "label": "Eyes Name",
+   "link": "",
+   "passId": "2129578955",
+   "passName": "",
+   "passPrice": "",
+   "value": "icon_1797976787870"
   }
  ],
  "achievements": [
@@ -305,5 +322,5 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T21:54:13.095Z"
+ "publishedAt": "2026-12-22T21:59:50.387Z"
 }
