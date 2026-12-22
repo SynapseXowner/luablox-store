@@ -120,42 +120,7 @@
    "type": "Profile frame"
   }
  ],
- "names": [
-  {
-   "animated": true,
-   "colors": [
-    "#9b45ff",
-    "#ff6bd6",
-    "#70e8ff"
-   ],
-   "currency": "coins",
-   "fill": "gif",
-   "font": "press-start-2p",
-   "glow": true,
-   "id": "name_1797004920559",
-   "image": "https://i.pinimg.com/originals/50/5c/cb/505ccb92d127120259714cc981b141bc.gif",
-   "name": "Black Electric",
-   "price": 25,
-   "robuxProductId": ""
-  },
-  {
-   "animated": true,
-   "colors": [
-    "#9b45ff",
-    "#ff6bd6",
-    "#70e8ff"
-   ],
-   "currency": "free",
-   "fill": "gif",
-   "font": "press-start-2p",
-   "glow": false,
-   "id": "name_1797958340147",
-   "image": "https://cdn.jumpshare.com/preview/oAfDGErb_BoZ2fCpk3FK4loPGJYq78CFUDFAiYs891R9QuwpeUFK96JOZIDYd3QfV2lQ4etb5owrR68yS46F8KnKbhp6QBm_Cso8jKkvpWI-jtLDez1CmKkPH",
-   "name": "LuaVerse",
-   "price": 0,
-   "robuxProductId": ""
-  }
- ],
+ "names": [],
  "icons": [
   {
    "currency": "coins",
@@ -226,5 +191,6 @@
    "value": "lb_admin_custom_1797966877557"
   }
  ],
- "publishedAt": "2026-12-22T19:14:45.287Z"
+ "achievements": [],
+ "publishedAt": "2026-12-22T19:44:56.168Z"
 }
