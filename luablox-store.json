@@ -159,7 +159,25 @@
    "type": "Profile frame"
   }
  ],
- "names": [],
+ "names": [
+  {
+   "animated": true,
+   "colors": [
+    "#9b45ff",
+    "#ff6bd6",
+    "#70e8ff"
+   ],
+   "currency": "robux",
+   "fill": "gif",
+   "font": "pacifico",
+   "glow": false,
+   "id": "name_1797976443088",
+   "image": "https://media.printables.com/media/prints/155802/images/1459509_3dd3fa05-31d0-4c7f-93cd-810ffb045366/demon-eyes.gif",
+   "name": "The All Seeing",
+   "price": 100,
+   "robuxProductId": "2129578955"
+  }
+ ],
  "icons": [
   {
    "currency": "coins",
@@ -262,6 +280,15 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1797976103497"
+  },
+  {
+   "kind": "name",
+   "label": "The All Seeing",
+   "link": "",
+   "passId": "2129578955",
+   "passName": "",
+   "passPrice": "",
+   "value": "name_1797976443088"
   }
  ],
  "achievements": [
@@ -278,5 +305,5 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T21:49:40.888Z"
+ "publishedAt": "2026-12-22T21:54:05.597Z"
 }
