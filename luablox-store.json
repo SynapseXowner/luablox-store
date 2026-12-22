@@ -202,14 +202,6 @@
    "name": "Dowg",
    "price": 55,
    "robuxProductId": ""
-  },
-  {
-   "currency": "robux",
-   "id": "icon_1797976787870",
-   "image": "https://media.printables.com/media/prints/155802/images/1459509_3dd3fa05-31d0-4c7f-93cd-810ffb045366/demon-eyes.gif",
-   "name": "Eyes Name",
-   "price": 55,
-   "robuxProductId": "2129578955"
   }
  ],
  "donorTiers": {
@@ -322,5 +314,5 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T21:59:59.212Z"
+ "publishedAt": "2026-12-22T22:00:16.785Z"
 }
