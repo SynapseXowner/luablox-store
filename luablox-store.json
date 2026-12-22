@@ -66,6 +66,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "free",
+   "desc": "Profile frame",
+   "id": "custom_1797956822418",
+   "image": "https://i.imgur.com/E0GmPjU.jpeg",
+   "layer": "behind",
+   "name": "LuaVerse",
+   "price": 0,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -139,5 +152,5 @@
    "value": "lb_admin_custom_1797956659476"
   }
  ],
- "publishedAt": "2026-12-22T16:26:56.036Z"
+ "publishedAt": "2026-12-22T16:27:04.926Z"
 }
