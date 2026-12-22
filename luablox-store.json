@@ -131,6 +131,19 @@
    "robuxProductId": "2129187330",
    "style": "rainbow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Profile frame",
+   "id": "custom_1797976103497",
+   "image": "https://i.pinimg.com/originals/93/7a/0f/937a0f64c67fc80a959be30c17c79a93.gif",
+   "layer": "behind",
+   "name": "- Akuma Reign",
+   "price": 0,
+   "robuxProductId": "2132274816",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [],
@@ -227,6 +240,15 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1797975688528"
+  },
+  {
+   "kind": "frame",
+   "label": "- Akuma Reign",
+   "link": "https://i.pinimg.com/originals/93/7a/0f/937a0f64c67fc80a959be30c17c79a93.gif",
+   "passId": "2132274816",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1797976103497"
   }
  ],
  "achievements": [
@@ -243,5 +265,5 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T21:42:25.385Z"
+ "publishedAt": "2026-12-22T21:48:26.008Z"
 }
