@@ -12,6 +12,19 @@
    "robuxProductId": "",
    "style": "gradient",
    "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Avatar border",
+   "id": "custom_1797976171461",
+   "image": "https://i.pinimg.com/originals/b0/85/d9/b085d9c4932ac7d1074d7505b44ea145.gif",
+   "layer": "behind",
+   "name": "Tenebris",
+   "price": 25,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -265,5 +278,5 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T21:48:33.318Z"
+ "publishedAt": "2026-12-22T21:49:33.975Z"
 }
