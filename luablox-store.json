@@ -232,18 +232,18 @@
   },
   {
    "currency": "coins",
-   "id": "icon_1797968853909",
-   "image": "https://i.imgur.com/EY6WAF1.png",
-   "name": "Cat",
+   "id": "icon_1797968916064",
+   "image": "https://i.imgur.com/vjNmAPs.png",
+   "name": "Dowg",
    "price": 55,
    "robuxProductId": ""
   },
   {
    "currency": "coins",
-   "id": "icon_1797968916064",
-   "image": "https://i.imgur.com/vjNmAPs.png",
-   "name": "Dowg",
-   "price": 55,
+   "id": "icon_1797968853909",
+   "image": "https://i.imgur.com/EY6WAF1.png",
+   "name": "Cat",
+   "price": 7000,
    "robuxProductId": ""
   }
  ],
@@ -348,5 +348,5 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T22:07:49.940Z"
+ "publishedAt": "2026-12-22T22:08:18.569Z"
 }
