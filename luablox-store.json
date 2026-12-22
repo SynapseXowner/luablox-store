@@ -127,7 +127,7 @@
    "image": "https://i.pinimg.com/originals/5c/0d/3a/5c0d3aeec3c658b9beac15df5adc5ca6.gif",
    "layer": "behind",
    "name": "Alice In Borderland",
-   "price": 0,
+   "price": 500,
    "robuxProductId": "2129187330",
    "style": "rainbow",
    "type": "Profile frame"
@@ -243,5 +243,5 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T21:41:38.347Z"
+ "publishedAt": "2026-12-22T21:42:18.233Z"
 }
