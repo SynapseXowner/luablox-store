@@ -207,6 +207,18 @@
    "value": "lb_admin_custom_1797966877557"
   }
  ],
- "achievements": [],
- "publishedAt": "2026-12-22T19:48:39.006Z"
+ "achievements": [
+  {
+   "id": "own_mxz4gh7dndja",
+   "at": 1797969230617,
+   "type": "openLink",
+   "goal": 1,
+   "title": "Join The Discord",
+   "desc": "",
+   "reward": 1000,
+   "cat": "Special",
+   "link": "https://discord.com/invite/nr5JEVmVy8"
+  }
+ ],
+ "publishedAt": "2026-12-22T19:53:53.127Z"
 }
