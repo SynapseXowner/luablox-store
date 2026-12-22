@@ -77,6 +77,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Avatar border",
+   "id": "custom_1797983508281",
+   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/80cb7921fce94556a5e3.gif",
+   "layer": "outside",
+   "name": "Blue Cat Ears Moving",
+   "price": 31,
+   "robuxProductId": "2128835114",
+   "style": "glow",
+   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -380,6 +393,15 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1797983293020"
+  },
+  {
+   "kind": "border",
+   "label": "Blue Cat Ears Moving",
+   "link": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/80cb7921fce94556a5e3.gif",
+   "passId": "2128835114",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1797983508281"
   }
  ],
  "achievements": [
@@ -403,5 +425,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-22T23:50:13.357Z"
+ "publishedAt": "2026-12-22T23:51:51.042Z"
 }
