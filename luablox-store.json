@@ -157,6 +157,19 @@
    "robuxProductId": "2132274816",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Profile frame",
+   "id": "custom_1797977087054",
+   "image": "https://i.pinimg.com/originals/1d/70/24/1d7024ed50512c3eecb71690f4013c8f.gif",
+   "layer": "behind",
+   "name": "Eye see you...",
+   "price": 150,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -289,15 +302,6 @@
    "passName": "",
    "passPrice": "",
    "value": "name_1797976443088"
-  },
-  {
-   "kind": "icon",
-   "label": "Eyes Name",
-   "link": "",
-   "passId": "2129578955",
-   "passName": "",
-   "passPrice": "",
-   "value": "icon_1797976787870"
   }
  ],
  "achievements": [
@@ -314,5 +318,5 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T22:00:25.704Z"
+ "publishedAt": "2026-12-22T22:04:49.577Z"
 }
