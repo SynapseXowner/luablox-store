@@ -25,6 +25,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Avatar border",
+   "id": "custom_1797977200724",
+   "image": "https://i.pinimg.com/originals/1d/70/24/1d7024ed50512c3eecb71690f4013c8f.gif",
+   "layer": "behind",
+   "name": "Eye see you...",
+   "price": 25,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -318,5 +331,5 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T22:04:58.165Z"
+ "publishedAt": "2026-12-22T22:06:43.234Z"
 }
