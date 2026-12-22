@@ -348,5 +348,12 @@
   }
  ],
  "userIcons": [],
- "publishedAt": "2026-12-22T22:08:36.393Z"
+ "sponsors": [
+  {
+   "id": "90981335",
+   "name": "MrMenno",
+   "total": 47
+  }
+ ],
+ "publishedAt": "2026-12-22T23:15:55.989Z"
 }
