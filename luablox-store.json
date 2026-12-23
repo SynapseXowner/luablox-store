@@ -121,19 +121,6 @@
    "color": "#9b45ff",
    "currency": "coins",
    "desc": "Avatar border",
-   "id": "custom_1797989579267",
-   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/7d41708381dd38529d27.png",
-   "layer": "outside",
-   "name": "Green Dragon",
-   "price": 1000,
-   "robuxProductId": "",
-   "style": "glow",
-   "type": "Avatar border"
-  },
-  {
-   "color": "#9b45ff",
-   "currency": "coins",
-   "desc": "Avatar border",
    "id": "custom_1797989821273",
    "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/088ea9076b9ad83fd49f.png",
    "layer": "outside",
@@ -534,5 +521,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T01:42:21.540Z"
+ "publishedAt": "2026-12-23T01:42:26.231Z"
 }
