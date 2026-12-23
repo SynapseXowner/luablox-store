@@ -90,6 +90,19 @@
    "robuxProductId": "2128835114",
    "style": "glow",
    "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Avatar border",
+   "id": "custom_1797989259155",
+   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/19b8cc044623499c7a94.webp",
+   "layer": "outside",
+   "name": "Blue Dragon Moving",
+   "price": 5000,
+   "robuxProductId": "2129699424",
+   "style": "glow",
+   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -428,6 +441,15 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1797983508281"
+  },
+  {
+   "kind": "border",
+   "label": "Blue Dragon Moving",
+   "link": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/19b8cc044623499c7a94.webp",
+   "passId": "2129699424",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1797989259155"
   }
  ],
  "achievements": [
@@ -451,5 +473,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T01:12:29.806Z"
+ "publishedAt": "2026-12-23T01:27:42.331Z"
 }
