@@ -606,6 +606,7 @@
   }
  ],
  "userIcons": [],
+ "userBadges": [],
  "sponsors": [
   {
    "id": "90981335",
@@ -613,5 +614,25 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T03:49:12.824Z"
+ "news": {
+  "at": 1798002775301,
+  "changelogs": [],
+  "announcements": [
+   {
+    "id": "say_1798002775298",
+    "label": "🎄",
+    "title": "MERRY CHRISTMAS!",
+    "text": "Have an amazing Christmas from LuaVerse. Thank you for using it!",
+    "look": "christmas",
+    "effect": "snow",
+    "big": true,
+    "link": "",
+    "linkText": "",
+    "at": 1798002775298,
+    "until": 1798261975298,
+    "off": false
+   }
+  ]
+ },
+ "publishedAt": "2026-12-23T05:13:48.373Z"
 }
