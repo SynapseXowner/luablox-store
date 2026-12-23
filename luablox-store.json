@@ -168,6 +168,32 @@
    "robuxProductId": "2130397362",
    "style": "glow",
    "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Avatar border",
+   "id": "custom_1797995720976",
+   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/6576ea5a90ce7b7f551f.png",
+   "layer": "outside",
+   "name": "Dragon Twins",
+   "price": 1000,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Avatar border",
+   "id": "custom_1797995800904",
+   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/cfb6bf8670918f8a6190.gif",
+   "layer": "outside",
+   "name": "Dragon Twins Moving",
+   "price": 31,
+   "robuxProductId": "2130007382",
+   "style": "glow",
+   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -542,6 +568,15 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1797993858770"
+  },
+  {
+   "kind": "border",
+   "label": "Dragon Twins Moving",
+   "link": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/cfb6bf8670918f8a6190.gif",
+   "passId": "2130007382",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1797995800904"
   }
  ],
  "achievements": [
@@ -554,7 +589,7 @@
    "desc": "",
    "reward": 1000,
    "cat": "Special",
-   "link": "https://discord.com/invite/nr5JEVmVy8"
+   "link": "https://discord.gg/jpy2geG83h"
   }
  ],
  "userIcons": [],
@@ -565,5 +600,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T02:44:24.782Z"
+ "publishedAt": "2026-12-23T03:17:15.710Z"
 }
