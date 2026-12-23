@@ -606,7 +606,16 @@
   }
  ],
  "userIcons": [],
- "userBadges": [],
+ "userBadges": [
+  {
+   "id": "b11237526182_1798002920141",
+   "at": 1798002920141,
+   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/da8c5851da51165be613.png",
+   "name": "Tester",
+   "user": "Drikni1812",
+   "player": "11237526182"
+  }
+ ],
  "sponsors": [
   {
    "id": "90981335",
@@ -634,5 +643,5 @@
    }
   ]
  },
- "publishedAt": "2026-12-23T05:14:14.774Z"
+ "publishedAt": "2026-12-23T05:15:25.158Z"
 }
