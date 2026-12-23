@@ -365,6 +365,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Profile frame",
+   "id": "custom_1797997749761",
+   "image": "https://i.pinimg.com/originals/96/d4/ae/96d4ae9cecf32e7b6927c171ef75f752.gif",
+   "layer": "behind",
+   "name": "Starfall",
+   "price": 1525,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -600,5 +613,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T03:17:15.710Z"
+ "publishedAt": "2026-12-23T03:49:12.824Z"
 }
