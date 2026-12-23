@@ -235,6 +235,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Profile frame",
+   "id": "custom_1797988313152",
+   "image": "https://img1.picmix.com/output/stamp/normal/6/6/4/5/2475466_557e9.gif",
+   "layer": "behind",
+   "name": "Sakuna Flowers",
+   "price": 150,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -425,5 +438,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-22T23:52:03.023Z"
+ "publishedAt": "2026-12-23T01:11:56.077Z"
 }
