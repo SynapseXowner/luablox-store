@@ -142,6 +142,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Avatar border",
+   "id": "custom_1797989821273",
+   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/088ea9076b9ad83fd49f.png",
+   "layer": "outside",
+   "name": "Void Dragon",
+   "price": 1000,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -512,5 +525,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T01:33:12.111Z"
+ "publishedAt": "2026-12-23T01:37:04.724Z"
 }
