@@ -103,6 +103,19 @@
    "robuxProductId": "2129699424",
    "style": "glow",
    "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Avatar border",
+   "id": "custom_1797989427242",
+   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/49bd26e66e55f4fab098.png",
+   "layer": "outside",
+   "name": "Dragon Blue",
+   "price": 1000,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -473,5 +486,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T01:27:49.996Z"
+ "publishedAt": "2026-12-23T01:30:30.544Z"
 }
