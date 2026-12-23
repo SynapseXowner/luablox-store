@@ -248,6 +248,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Profile frame",
+   "id": "custom_1797988347194",
+   "image": "https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUyODV1aWwyeXdzYThsMWxlYnoyb2RoaGZtZzljNGh4b3k2ZHA2cmNsNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GHKlVpc6ThFB9Zk41M/giphy.gif",
+   "layer": "behind",
+   "name": "Hakker Buddy",
+   "price": 101010,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -438,5 +451,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T01:11:56.077Z"
+ "publishedAt": "2026-12-23T01:12:29.806Z"
 }
