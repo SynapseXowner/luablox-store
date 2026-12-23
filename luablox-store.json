@@ -155,19 +155,6 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Avatar border"
-  },
-  {
-   "color": "#9b45ff",
-   "currency": "robux",
-   "desc": "Avatar border",
-   "id": "custom_1797993129391",
-   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/1d8ff2446fddf0cdd4e0.webp",
-   "layer": "outside",
-   "name": "Moving Dragon",
-   "price": 31,
-   "robuxProductId": "2130397362",
-   "style": "glow",
-   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -556,5 +543,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T02:42:51.593Z"
+ "publishedAt": "2026-12-23T02:43:15.483Z"
 }
