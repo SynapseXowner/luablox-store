@@ -142,19 +142,6 @@
    "robuxProductId": "2129947342",
    "style": "glow",
    "type": "Avatar border"
-  },
-  {
-   "color": "#9b45ff",
-   "currency": "coins",
-   "desc": "Avatar border",
-   "id": "custom_1797990164358",
-   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/fb86fb8f1352ab067f53.png",
-   "layer": "behind",
-   "name": "Red Dragon",
-   "price": 1000,
-   "robuxProductId": "",
-   "style": "glow",
-   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -534,5 +521,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T01:43:04.869Z"
+ "publishedAt": "2026-12-23T01:43:11.227Z"
 }
