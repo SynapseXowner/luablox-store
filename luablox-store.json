@@ -151,7 +151,7 @@
    "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/fb86fb8f1352ab067f53.png",
    "layer": "outside",
    "name": "Red Dragon",
-   "price": 100,
+   "price": 1000,
    "robuxProductId": "",
    "style": "glow",
    "type": "Avatar border"
@@ -534,5 +534,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T01:43:25.303Z"
+ "publishedAt": "2026-12-23T01:43:29.845Z"
 }
