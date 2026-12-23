@@ -155,6 +155,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Avatar border",
+   "id": "custom_1797993858770",
+   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/e3f47fb8c0dcdb6c44da.gif",
+   "layer": "outside",
+   "name": "Dragon Red Moving",
+   "price": 31,
+   "robuxProductId": "2130397362",
+   "style": "glow",
+   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -520,6 +533,15 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1797993129391"
+  },
+  {
+   "kind": "border",
+   "label": "Dragon Red Moving",
+   "link": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/e3f47fb8c0dcdb6c44da.gif",
+   "passId": "2130397362",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1797993858770"
   }
  ],
  "achievements": [
@@ -543,5 +565,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T02:43:15.483Z"
+ "publishedAt": "2026-12-23T02:44:24.782Z"
 }
