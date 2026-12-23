@@ -121,19 +121,6 @@
    "color": "#9b45ff",
    "currency": "coins",
    "desc": "Avatar border",
-   "id": "custom_1797989459498",
-   "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/330df688df2f530cd6bd.png",
-   "layer": "outside",
-   "name": "Golden Dragon",
-   "price": 1000,
-   "robuxProductId": "",
-   "style": "glow",
-   "type": "Avatar border"
-  },
-  {
-   "color": "#9b45ff",
-   "currency": "coins",
-   "desc": "Avatar border",
    "id": "custom_1797989579267",
    "image": "https://raw.githubusercontent.com/SynapseXowner/luablox-store/main/images/7d41708381dd38529d27.png",
    "layer": "outside",
@@ -547,5 +534,5 @@
    "total": 47
   }
  ],
- "publishedAt": "2026-12-23T01:41:29.185Z"
+ "publishedAt": "2026-12-23T01:42:05.795Z"
 }
