@@ -615,24 +615,9 @@
   }
  ],
  "news": {
-  "at": 1798002775301,
+  "at": 1798002843569,
   "changelogs": [],
-  "announcements": [
-   {
-    "id": "say_1798002775298",
-    "label": "🎄",
-    "title": "MERRY CHRISTMAS!",
-    "text": "Have an amazing Christmas from LuaVerse. Thank you for using it!",
-    "look": "christmas",
-    "effect": "snow",
-    "big": true,
-    "link": "",
-    "linkText": "",
-    "at": 1798002775298,
-    "until": 1798261975298,
-    "off": false
-   }
-  ]
+  "announcements": []
  },
- "publishedAt": "2026-12-23T05:13:48.373Z"
+ "publishedAt": "2026-12-23T05:14:03.971Z"
 }
