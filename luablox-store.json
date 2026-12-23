@@ -378,6 +378,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Profile frame",
+   "id": "custom_1798042059968",
+   "image": "https://i.pinimg.com/originals/01/2d/fd/012dfdda009cb562f43eaaf737f27b2b.gif",
+   "layer": "behind",
+   "name": "Forgive",
+   "price": 75,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -651,5 +664,5 @@
    }
   ]
  },
- "publishedAt": "2026-12-23T15:41:14.521Z"
+ "publishedAt": "2026-12-23T16:07:43.198Z"
 }
