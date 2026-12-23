@@ -427,6 +427,23 @@
    "name": "Eye see you",
    "price": 100,
    "robuxProductId": ""
+  },
+  {
+   "animated": true,
+   "colors": [
+    "#ffffff",
+    "#ff00b7",
+    "#70e8ff"
+   ],
+   "currency": "coins",
+   "fill": "gif",
+   "font": "bungee",
+   "glow": false,
+   "id": "name_1798042207500",
+   "image": "https://i.pinimg.com/originals/61/3f/ff/613fff320531869fb9b0c801966eb8de.gif",
+   "name": "Dark Red Seeing Eye",
+   "price": 100,
+   "robuxProductId": ""
   }
  ],
  "icons": [
@@ -664,5 +681,5 @@
    }
   ]
  },
- "publishedAt": "2026-12-23T16:07:43.198Z"
+ "publishedAt": "2026-12-23T16:10:10.628Z"
 }
