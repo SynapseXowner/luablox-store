@@ -404,6 +404,19 @@
    "robuxProductId": "2132852786",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "coins",
+   "desc": "Profile frame",
+   "id": "custom_1798097631662",
+   "image": "https://i.pinimg.com/originals/40/59/f6/4059f6a3c4a67054f2dfbfccd4cf9761.gif",
+   "layer": "behind",
+   "name": "Skeleton Dance",
+   "price": 100,
+   "robuxProductId": "",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -703,5 +716,5 @@
    }
   ]
  },
- "publishedAt": "2026-12-24T07:14:17.503Z"
+ "publishedAt": "2026-12-24T07:33:54.798Z"
 }
