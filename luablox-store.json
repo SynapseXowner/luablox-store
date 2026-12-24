@@ -391,6 +391,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Profile frame",
+   "id": "custom_1798096454294",
+   "image": "https://gifdb.com/images/thumbnail/a-black-and-white-cartoon-of-a-group-of-men-wearing-masks-k5dh1p0pmjmuje4l.gif",
+   "layer": "behind",
+   "name": "Laught3r",
+   "price": 31,
+   "robuxProductId": "2132852786",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -620,6 +633,15 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1797995800904"
+  },
+  {
+   "kind": "frame",
+   "label": "Laught3r",
+   "link": "https://gifdb.com/images/thumbnail/a-black-and-white-cartoon-of-a-group-of-men-wearing-masks-k5dh1p0pmjmuje4l.gif",
+   "passId": "2132852786",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1798096454294"
   }
  ],
  "achievements": [
@@ -681,5 +703,5 @@
    }
   ]
  },
- "publishedAt": "2026-12-23T16:10:10.628Z"
+ "publishedAt": "2026-12-24T07:14:17.503Z"
 }
