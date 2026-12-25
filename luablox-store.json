@@ -194,6 +194,19 @@
    "robuxProductId": "2130007382",
    "style": "glow",
    "type": "Avatar border"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Avatar border",
+   "id": "custom_1798164646568",
+   "image": "https://images.steamusercontent.com/ugc/2305342962235523254/39FB8DB34DCC70AEA0D62F5699538685EE6A1BB0/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true",
+   "layer": "behind",
+   "name": "GTA VI",
+   "price": 100,
+   "robuxProductId": "2133112838",
+   "style": "glow",
+   "type": "Avatar border"
   }
  ],
  "frames": [
@@ -272,19 +285,6 @@
    "name": "Nyan Cat",
    "price": 31,
    "robuxProductId": "2128236983",
-   "style": "glow",
-   "type": "Profile frame"
-  },
-  {
-   "color": "#9b45ff",
-   "currency": "free",
-   "desc": "Profile frame",
-   "id": "custom_1797958241920",
-   "image": "https://cdn.jumpshare.com/preview/oAfDGErb_BoZ2fCpk3FK4loPGJYq78CFUDFAiYs891R9QuwpeUFK96JOZIDYd3QfV2lQ4etb5owrR68yS46F8KnKbhp6QBm_Cso8jKkvpWI-jtLDez1CmKkPH",
-   "layer": "behind",
-   "name": "LuaVerse Flaming",
-   "price": 0,
-   "robuxProductId": "",
    "style": "glow",
    "type": "Profile frame"
   },
@@ -417,6 +417,19 @@
    "robuxProductId": "",
    "style": "glow",
    "type": "Profile frame"
+  },
+  {
+   "color": "#9b45ff",
+   "currency": "robux",
+   "desc": "Profile frame",
+   "id": "custom_1798164453258",
+   "image": "https://yourkenora.ca/wp-content/uploads/2026/12/gta-gta6-gtavi-c7rx20wntrmupes8va.gif",
+   "layer": "behind",
+   "name": "GTA VI",
+   "price": 31,
+   "robuxProductId": "2133112838",
+   "style": "glow",
+   "type": "Profile frame"
   }
  ],
  "names": [
@@ -470,6 +483,23 @@
    "name": "Dark Red Seeing Eye",
    "price": 100,
    "robuxProductId": ""
+  },
+  {
+   "animated": true,
+   "colors": [
+    "#9b45ff",
+    "#ff6bd6",
+    "#70e8ff"
+   ],
+   "currency": "robux",
+   "fill": "gif",
+   "font": "permanent-marker",
+   "glow": false,
+   "id": "name_1798164703158",
+   "image": "https://img.magnific.com/free-photo/illustration-tourist-attraction-city_23-2151852292.jpg?semt=ais_hybrid&w=740&q=80",
+   "name": "GTA VI",
+   "price": 100,
+   "robuxProductId": "2133112838"
   }
  ],
  "icons": [
@@ -655,6 +685,33 @@
    "passName": "",
    "passPrice": "",
    "value": "lb_admin_custom_1798096454294"
+  },
+  {
+   "kind": "frame",
+   "label": "GTA VI",
+   "link": "https://yourkenora.ca/wp-content/uploads/2026/12/gta-gta6-gtavi-c7rx20wntrmupes8va.gif",
+   "passId": "2133112838",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1798164453258"
+  },
+  {
+   "kind": "border",
+   "label": "GTA VI",
+   "link": "https://images.steamusercontent.com/ugc/2305342962235523254/39FB8DB34DCC70AEA0D62F5699538685EE6A1BB0/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true",
+   "passId": "2133112838",
+   "passName": "",
+   "passPrice": "",
+   "value": "lb_admin_custom_1798164646568"
+  },
+  {
+   "kind": "name",
+   "label": "GTA VI",
+   "link": "",
+   "passId": "2133112838",
+   "passName": "",
+   "passPrice": "",
+   "value": "name_1798164703158"
   }
  ],
  "achievements": [
@@ -716,5 +773,5 @@
    }
   ]
  },
- "publishedAt": "2026-12-24T07:33:54.798Z"
+ "publishedAt": "2026-12-25T02:12:47.598Z"
 }
